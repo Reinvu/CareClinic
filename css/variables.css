@@ -1,0 +1,32 @@
+:root {
+  /* Палитра: белая тема Notion + свежие серо-голубые и шалфейные акценты */
+  --bg-page: #f6f9fb;
+  --bg-surface: #ffffff;
+  --bg-muted: #edf3f5;
+  --bg-hover: #e6eef2;
+
+  --text-main: #1f2a2e;
+  --text-secondary: #5a6c73;
+  --text-muted: #7c8f96;
+
+  --accent: #7da35b;
+  --accent-dark: #5f8241;
+  --accent-soft: #eaf3e1;
+  --accent-line: #c7dcb2;
+
+  --danger-bg: #fdf0ee;
+  --danger-text: #a43e32;
+  --info-bg: #eaf2f8;
+  --info-text: #2e5f85;
+
+  --border: #dfe8ec;
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+
+  --shadow-sm: 0 2px 10px rgba(31, 42, 46, 0.04);
+  --shadow-drawer: 8px 0 30px rgba(31, 42, 46, 0.08);
+
+  --topbar-height: 54px;
+  --sidebar-width: 270px;
+}
